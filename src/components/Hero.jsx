@@ -33,23 +33,23 @@ export const Hero = () => {
           animate="animate"
         >
           <motion.div className="hero-badge">
-            <span> 👋 Hello, I'm </span>
+            <span> 👋 Olá, eu sou </span>
           </motion.div>
           <motion.h1
             className="glitch"
             variants={fadeInUp}
             whileHover={{ scale: 1.02 }}
           >
-            PedroTech
+            Eduardo M
           </motion.h1>
           <motion.h2 className="hero-subtitle" variants={fadeInUp}>
             {" "}
-            Creative Developer & Designer
+            Desenvolvedor Full-Stack
           </motion.h2>
           <motion.p className="hero-description" variants={fadeInUp}>
-            I craft beautiful digital experiences that combine stunning design
-            with powerful functionality. Specializing in modern web applications
-            and interactive user interfaces.
+            Crio experiências digitais incríveis que combinam design deslumbrante
+            com funcionalidades poderosas. Especializada em aplicações web modernas
+            e interfaces de usuário interativas.
           </motion.p>
 
           <motion.div className="cta-buttons" variants={staggerContainer}>
@@ -60,7 +60,7 @@ export const Hero = () => {
               whileTap={{ scale: 0.95 }}
             >
               {" "}
-              View My Work
+              Veja meus Projetos
             </motion.a>
             <motion.a
               href="#contacts"
@@ -68,18 +68,18 @@ export const Hero = () => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              Contact Me
+              Entre em Contato
             </motion.a>
           </motion.div>
           <motion.div className="social-links" variants={staggerContainer}>
-            <motion.a href="https://github.com" target="_blank">
+            <motion.a href="https://github.com/EduardoMSouza" target="_blank">
               <i className="fab fa-github"> </i>
             </motion.a>
-            <motion.a href="https://linkedin.com" target="_blank">
+            <motion.a href="https://www.linkedin.com/in/jos%C3%A9-eduardo-monteiro-de-souza-0b9398235/" target="_blank">
               <i className="fab fa-linkedin"> </i>
             </motion.a>
-            <motion.a href="https://twitter.com" target="_blank">
-              <i className="fab fa-twitter"> </i>
+            <motion.a href="https://www.instagram.com/eduardosouza9908/" target="_blank">
+              <i className="fab fa-instagram"> </i>
             </motion.a>
           </motion.div>
         </motion.div>
@@ -104,23 +104,23 @@ export const Hero = () => {
               }}
               style={vscDarkPlus}
             >
-              {`const aboutMe: DeveloperProfile = {
-  codename: "PedroTech",
-  origin: "🌍 Somewhere between a coffee shop and a terminal",
-  role: "Fullstack Web Sorcerer",
+              {`const sobreMim: PerfilDesenvolvedor = {
+  codinome: "EduardoMonteiro",
+  origem: "🌍 Em algum lugar entre um café e um terminal",
+  papel: "Feiticeiro Fullstack da Web",
   stack: {
-    languages: ["JavaScript", "TypeScript", "SQL"],
+    linguagens: ["JavaScript", "TypeScript", "SQL"],
     frameworks: ["React", "Next.js", "TailwindCSS", "Supabase"],
   },
-  traits: [
-    "pixel-perfectionist",
-    "API whisperer",
-    "dark mode advocate",
-    "terminal aesthetic enthusiast",
+  caracteristicas: [
+    "perfeccionista em pixels",
+    "sussurrador de APIs",
+    "defensor do modo escuro",
+    "entusiasta da estética do terminal",
   ],
-  missionStatement:
-    "Turning ideas into interfaces and bugs into feature",
-  availability: "Available for hire",
+  declaracaoDeMissao:
+    "Transformando ideias em interfaces e bugs em funcionalidades",
+  disponibilidade: "Disponível para contratação",
 };`}
             </SyntaxHighlighter>
           </div>
@@ -134,7 +134,7 @@ export const Hero = () => {
               <span className="card-icon"> 💻 </span>
               <span className="card-text">
                 {" "}
-                Currently working on something awesome!
+              Atualmente trabalhando em algo incrível!
               </span>
             </div>
           </motion.div>

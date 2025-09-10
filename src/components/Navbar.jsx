@@ -48,14 +48,14 @@ export const Navbar = () => {
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.95 }}
         >
-          <a href="#projects"> Projects</a>
+          <a href="#projects"> Projetos</a>
         </motion.li>
         <motion.li
           variants={fadeInUp}
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.95 }}
         >
-          <a href="#contact"> Contact</a>
+          <a href="#contact"> Contato</a>
         </motion.li>
       </motion.ul>
     </motion.nav>

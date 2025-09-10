@@ -96,7 +96,7 @@ export const Contact = () => {
         animate="animate"
         viewport={{ once: true }}
       >
-        Get in Touch
+        Entre em contato
       </motion.h2>
 
       <motion.div className="contact-content" variants={fadeInUp}>
@@ -104,7 +104,7 @@ export const Contact = () => {
           <motion.input
             type="text"
             name="name"
-            placeholder="Your Name..."
+            placeholder="Seu Nome..."
             required
             whileFocus={{ scale: 1.02 }}
             onChange={handleInputChange}
@@ -112,14 +112,14 @@ export const Contact = () => {
           <motion.input
             type="email"
             name="email"
-            placeholder="Your Email..."
+            placeholder="Seu Email..."
             required
             whileFocus={{ scale: 1.02 }}
             onChange={handleInputChange}
           />
           <motion.textarea
             name="message"
-            placeholder="Your Message..."
+            placeholder="Sua Mensagem..."
             required
             whileFocus={{ scale: 1.02 }}
             onChange={handleInputChange}
@@ -132,7 +132,7 @@ export const Contact = () => {
             whileTap={{ scale: 0.95 }}
             disabled={formStatus.submitting}
           >
-            {formStatus.submitting ? "Sending..." : "Send Message"}
+            {formStatus.submitting ? "Enviando..." : "Enviar Mensagem"}
           </motion.button>
 
           {formStatus.message && (

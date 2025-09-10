@@ -30,7 +30,7 @@ export const Projects = () => {
         whileInView="animate"
         viewport={{ once: true }}
       >
-        My Projects
+        Meus Projetos
       </motion.h2>
       <motion.div
         className="project-grid"
@@ -46,13 +46,12 @@ export const Projects = () => {
         >
           <motion.div
             className="project-image"
-            style={{ backgroundImage: "url('/projects/ai-saas.png')" }}
+            style={{ backgroundImage: "url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLJaxbhs_oEe4XINAWMbNHD8IY6EKrI8HWAQ&s')" }}
             whileHover={{ scale: 1.05, transition: { duration: 0.2 } }}
           />
-          <h3> AI SaaS Platform</h3>
+          <h3> Em breve</h3>
           <p>
-            A modern SaaS platform built with Next.js and OpenAI integration,
-            featuring real-time AI-powered content generation and analytics.
+            Estamos trabalhando nisso
           </p>
           <div className="project-tech">
             <span>Next.js</span>
@@ -69,15 +68,14 @@ export const Projects = () => {
           <motion.div
             className="project-image"
             style={{
-              backgroundImage: "url('/projects/social-media.png')",
+              backgroundImage: "url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLJaxbhs_oEe4XINAWMbNHD8IY6EKrI8HWAQ&s')",
             }}
             whileHover={{ scale: 1.05 }}
             transition={{ duration: 0.2 }}
           />
-          <h3>Social Media Dashboard</h3>
+          <h3>Em breve</h3>
           <p>
-            A comprehensive social media management dashboard with analytics,
-            scheduling, and engagement tracking features.
+            Estamos trabalhando nisso
           </p>
           <div className="project-tech">
             <span>React</span>
@@ -94,15 +92,14 @@ export const Projects = () => {
           <motion.div
             className="project-image"
             style={{
-              backgroundImage: "url('/projects/stopwatch.png')",
+              backgroundImage: "url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLJaxbhs_oEe4XINAWMbNHD8IY6EKrI8HWAQ&s')",
             }}
             whileHover={{ scale: 1.05 }}
             transition={{ duration: 0.2 }}
           />
-          <h3>Productivity Timer</h3>
+          <h3>Em breve</h3>
           <p>
-            A sleek productivity timer application with customizable work
-            sessions, statistics tracking, and dark mode support.
+            Estamos trabalhando nisso
           </p>
           <div className="project-tech">
             <span>React</span>
